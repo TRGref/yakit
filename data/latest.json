@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "yakit.php",
-  "fetched_at": "2026-12-29T10:57:48.423Z",
-  "price_date": "2026-12-29",
+  "fetched_at": "2026-12-30T10:44:27.075Z",
+  "price_date": "2026-12-30",
   "summary": {
     "cities_requested": 82,
     "cities_saved": 82,
@@ -19,8 +19,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 91.2,
           "lpg": 47.31
         },
         "po": {
@@ -44,8 +44,8 @@
           "lpg": 49.29
         },
         "shell": {
-          "benzin": 79.6,
-          "dizel": 91.4,
+          "benzin": 79.7,
+          "dizel": 91.6,
           "lpg": 47.21
         },
         "po": {
@@ -69,8 +69,8 @@
           "lpg": 49.29
         },
         "shell": {
-          "benzin": 79.5,
-          "dizel": 91.5,
+          "benzin": 79.6,
+          "dizel": 91.6,
           "lpg": 49.29
         },
         "po": {
@@ -94,8 +94,8 @@
           "lpg": 51.09
         },
         "shell": {
-          "benzin": 79.9,
-          "dizel": 91.8,
+          "benzin": 80,
+          "dizel": 92,
           "lpg": 51.92
         },
         "po": {
@@ -119,8 +119,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.3,
-          "dizel": 91.1,
+          "benzin": 79.4,
+          "dizel": 91.3,
           "lpg": 48.15
         },
         "po": {
@@ -144,8 +144,8 @@
           "lpg": 49.99
         },
         "shell": {
-          "benzin": 79,
-          "dizel": 90.8,
+          "benzin": 79.1,
+          "dizel": 91,
           "lpg": 48.32
         },
         "po": {
@@ -169,8 +169,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 78.4,
-          "dizel": 90.3,
+          "benzin": 78.5,
+          "dizel": 90.4,
           "lpg": 48.12
         },
         "po": {
@@ -194,8 +194,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.6,
-          "dizel": 91.6,
+          "benzin": 79.7,
+          "dizel": 91.7,
           "lpg": 48.96
         },
         "po": {
@@ -219,8 +219,8 @@
           "lpg": 50.99
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 91.5,
           "lpg": 51.37
         },
         "po": {
@@ -244,8 +244,8 @@
           "lpg": 50.69
         },
         "shell": {
-          "benzin": 79.3,
-          "dizel": 91.1,
+          "benzin": 79.4,
+          "dizel": 91.3,
           "lpg": 49.57
         },
         "po": {
@@ -269,8 +269,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 78.9,
-          "dizel": 90.8,
+          "benzin": 79,
+          "dizel": 90.9,
           "lpg": 47.38
         },
         "po": {
@@ -294,8 +294,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 91,
           "lpg": 47.7
         },
         "po": {
@@ -319,8 +319,8 @@
           "lpg": 49.69
         },
         "shell": {
-          "benzin": 78.7,
-          "dizel": 90.4,
+          "benzin": 78.8,
+          "dizel": 90.5,
           "lpg": 48.09
         },
         "po": {
@@ -344,8 +344,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.8,
-          "dizel": 91.8,
+          "benzin": 79.9,
+          "dizel": 92,
           "lpg": 49.12
         },
         "po": {
@@ -369,8 +369,8 @@
           "lpg": 50.29
         },
         "shell": {
-          "benzin": 79.2,
-          "dizel": 91,
+          "benzin": 79.3,
+          "dizel": 91.2,
           "lpg": 49.15
         },
         "po": {
@@ -394,8 +394,8 @@
           "lpg": 48.49
         },
         "shell": {
-          "benzin": 78.4,
-          "dizel": 90,
+          "benzin": 78.5,
+          "dizel": 90.1,
           "lpg": 47.76
         },
         "po": {
@@ -419,8 +419,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.9,
-          "dizel": 91.9,
+          "benzin": 80,
+          "dizel": 92,
           "lpg": 50.58
         },
         "po": {
@@ -444,8 +444,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 80,
-          "dizel": 92,
+          "benzin": 80.1,
+          "dizel": 92.1,
           "lpg": 50.69
         },
         "po": {
@@ -469,8 +469,8 @@
           "lpg": 48.99
         },
         "shell": {
-          "benzin": 78.5,
-          "dizel": 90.1,
+          "benzin": 78.6,
+          "dizel": 90.2,
           "lpg": 47.3
         },
         "po": {
@@ -494,8 +494,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.4,
+          "benzin": 79.5,
+          "dizel": 91.5,
           "lpg": 48.48
         },
         "po": {
@@ -519,8 +519,8 @@
           "lpg": 48.99
         },
         "shell": {
-          "benzin": 78.5,
-          "dizel": 90.2,
+          "benzin": 78.6,
+          "dizel": 90.3,
           "lpg": 47.6
         },
         "po": {
@@ -544,9 +544,9 @@
           "lpg": 47.99
         },
         "shell": {
-          "benzin": 79,
-          "dizel": 90.9,
-          "lpg": 47.62
+          "benzin": 79.1,
+          "dizel": 91,
+          "lpg": 47.61
         },
         "po": {
           "benzin": 79,
@@ -569,8 +569,8 @@
           "lpg": 49.89
         },
         "shell": {
-          "benzin": 78.8,
-          "dizel": 90.7,
+          "benzin": 78.9,
+          "dizel": 90.8,
           "lpg": 48.16
         },
         "po": {
@@ -594,8 +594,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79,
-          "dizel": 90.8,
+          "benzin": 79.1,
+          "dizel": 91,
           "lpg": 48.93
         },
         "po": {
@@ -619,8 +619,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 91.2,
           "lpg": 47.87
         },
         "po": {
@@ -644,8 +644,8 @@
           "lpg": 48.99
         },
         "shell": {
-          "benzin": 79.8,
-          "dizel": 91.8,
+          "benzin": 79.9,
+          "dizel": 92,
           "lpg": 49.03
         },
         "po": {
@@ -669,8 +669,8 @@
           "lpg": 49.19
         },
         "shell": {
-          "benzin": 78.3,
-          "dizel": 90,
+          "benzin": 78.4,
+          "dizel": 90.1,
           "lpg": 46.82
         },
         "po": {
@@ -694,8 +694,8 @@
           "lpg": 49.79
         },
         "shell": {
-          "benzin": 78.5,
-          "dizel": 90.4,
+          "benzin": 78.6,
+          "dizel": 90.5,
           "lpg": 47.74
         },
         "po": {
@@ -719,8 +719,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 80,
-          "dizel": 91.9,
+          "benzin": 80.1,
+          "dizel": 92.1,
           "lpg": 49.09
         },
         "po": {
@@ -744,8 +744,8 @@
           "lpg": 50.09
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 91.4,
           "lpg": 50.58
         },
         "po": {
@@ -769,8 +769,8 @@
           "lpg": 50.19
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 91.5,
           "lpg": 50.84
         },
         "po": {
@@ -794,8 +794,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 78.6,
-          "dizel": 90.3,
+          "benzin": 78.7,
+          "dizel": 90.5,
           "lpg": 48.2
         },
         "po": {
@@ -819,8 +819,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.3,
-          "dizel": 91.2,
+          "benzin": 79.4,
+          "dizel": 91.3,
           "lpg": 47.04
         },
         "po": {
@@ -844,8 +844,8 @@
           "lpg": 49.89
         },
         "shell": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 91.2,
           "lpg": 48.04
         },
         "po": {
@@ -869,8 +869,8 @@
           "lpg": 50.59
         },
         "shell": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 91.2,
           "lpg": 48.45
         },
         "po": {
@@ -894,8 +894,8 @@
           "lpg": 50.49
         },
         "shell": {
-          "benzin": 80,
-          "dizel": 92,
+          "benzin": 80.1,
+          "dizel": 92.1,
           "lpg": null
         },
         "po": {
@@ -919,8 +919,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 91.1,
           "lpg": 46.5
         },
         "po": {
@@ -944,8 +944,8 @@
           "lpg": 51.19
         },
         "shell": {
-          "benzin": 80,
-          "dizel": 91.8,
+          "benzin": 80.1,
+          "dizel": 91.9,
           "lpg": 52
         },
         "po": {
@@ -969,8 +969,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.5,
-          "dizel": 91.5,
+          "benzin": 79.6,
+          "dizel": 91.6,
           "lpg": 48.63
         },
         "po": {
@@ -994,8 +994,8 @@
           "lpg": 48.99
         },
         "shell": {
-          "benzin": 77.4,
-          "dizel": 89.2,
+          "benzin": 77.5,
+          "dizel": 89.3,
           "lpg": 47.34
         },
         "po": {
@@ -1019,8 +1019,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 77.4,
-          "dizel": 89.2,
+          "benzin": 77.5,
+          "dizel": 89.3,
           "lpg": 47.34
         },
         "po": {
@@ -1044,8 +1044,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 78.6,
-          "dizel": 90.5,
+          "benzin": 78.7,
+          "dizel": 90.7,
           "lpg": 47.3
         },
         "po": {
@@ -1069,8 +1069,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 91.4,
           "lpg": 47.02
         },
         "po": {
@@ -1094,8 +1094,8 @@
           "lpg": 48.49
         },
         "shell": {
-          "benzin": 78.7,
-          "dizel": 90.4,
+          "benzin": 78.8,
+          "dizel": 90.5,
           "lpg": 47.59
         },
         "po": {
@@ -1119,8 +1119,8 @@
           "lpg": 49.79
         },
         "shell": {
-          "benzin": 79.3,
-          "dizel": 91.1,
+          "benzin": 79.4,
+          "dizel": 91.3,
           "lpg": 47.89
         },
         "po": {
@@ -1144,8 +1144,8 @@
           "lpg": 51.09
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 91.5,
           "lpg": 51.32
         },
         "po": {
@@ -1169,8 +1169,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.1,
-          "dizel": 90.9,
+          "benzin": 79.2,
+          "dizel": 91.1,
           "lpg": 50.04
         },
         "po": {
@@ -1194,8 +1194,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 91.4,
           "lpg": 48.27
         },
         "po": {
@@ -1216,11 +1216,11 @@
         "opet": {
           "benzin": 79.12,
           "dizel": 91.09,
-          "lpg": 49.59
+          "lpg": null
         },
         "shell": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 91.1,
           "lpg": 46.6
         },
         "po": {
@@ -1241,11 +1241,11 @@
         "opet": {
           "benzin": 78.72,
           "dizel": 90.66,
-          "lpg": 49.29
+          "lpg": null
         },
         "shell": {
-          "benzin": 78.7,
-          "dizel": 90.6,
+          "benzin": 78.8,
+          "dizel": 90.7,
           "lpg": 47.44
         },
         "po": {
@@ -1269,8 +1269,8 @@
           "lpg": 49.79
         },
         "shell": {
-          "benzin": 78.5,
-          "dizel": 90.4,
+          "benzin": 78.6,
+          "dizel": 90.5,
           "lpg": 47.15
         },
         "po": {
@@ -1294,8 +1294,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 78.7,
-          "dizel": 90.6,
+          "benzin": 78.8,
+          "dizel": 90.7,
           "lpg": 48.35
         },
         "po": {
@@ -1319,8 +1319,8 @@
           "lpg": 49.09
         },
         "shell": {
-          "benzin": 77.8,
-          "dizel": 89.5,
+          "benzin": 77.9,
+          "dizel": 89.6,
           "lpg": 46.89
         },
         "po": {
@@ -1344,8 +1344,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.4,
+          "benzin": 79.5,
+          "dizel": 91.6,
           "lpg": 48.88
         },
         "po": {
@@ -1366,11 +1366,11 @@
         "opet": {
           "benzin": 79.37,
           "dizel": 91.12,
-          "lpg": 49.59
+          "lpg": null
         },
         "shell": {
-          "benzin": 79.3,
-          "dizel": 91,
+          "benzin": 79.4,
+          "dizel": 91.2,
           "lpg": 47.87
         },
         "po": {
@@ -1394,8 +1394,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.6,
-          "dizel": 91.4,
+          "benzin": 79.7,
+          "dizel": 91.6,
           "lpg": 48.22
         },
         "po": {
@@ -1419,8 +1419,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 78.7,
-          "dizel": 90.6,
+          "benzin": 78.8,
+          "dizel": 90.8,
           "lpg": 47.22
         },
         "po": {
@@ -1444,8 +1444,8 @@
           "lpg": 48.99
         },
         "shell": {
-          "benzin": 79.8,
-          "dizel": 91.8,
+          "benzin": 79.9,
+          "dizel": 92,
           "lpg": 49.27
         },
         "po": {
@@ -1469,8 +1469,8 @@
           "lpg": 49.39
         },
         "shell": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 91.2,
           "lpg": 48.16
         },
         "po": {
@@ -1494,8 +1494,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 91.3,
           "lpg": 48.8
         },
         "po": {
@@ -1519,8 +1519,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 80,
-          "dizel": 92,
+          "benzin": 80.1,
+          "dizel": 92.1,
           "lpg": 50.58
         },
         "po": {
@@ -1544,8 +1544,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.3,
-          "dizel": 91.2,
+          "benzin": 79.4,
+          "dizel": 91.3,
           "lpg": 48.31
         },
         "po": {
@@ -1566,11 +1566,11 @@
         "opet": {
           "benzin": 79.24,
           "dizel": 91.19,
-          "lpg": 49.59
+          "lpg": null
         },
         "shell": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 91.2,
           "lpg": 47.39
         },
         "po": {
@@ -1594,8 +1594,8 @@
           "lpg": 49.99
         },
         "shell": {
-          "benzin": 79,
-          "dizel": 90.8,
+          "benzin": 79.1,
+          "dizel": 91,
           "lpg": 48.01
         },
         "po": {
@@ -1619,8 +1619,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 91.1,
           "lpg": 45.05
         },
         "po": {
@@ -1644,8 +1644,8 @@
           "lpg": 50.59
         },
         "shell": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 91.2,
           "lpg": 49.29
         },
         "po": {
@@ -1666,11 +1666,11 @@
         "opet": {
           "benzin": 78.18,
           "dizel": 89.91,
-          "lpg": 49.19
+          "lpg": null
         },
         "shell": {
-          "benzin": 78.1,
-          "dizel": 89.8,
+          "benzin": 78.2,
+          "dizel": 89.9,
           "lpg": 46.99
         },
         "po": {
@@ -1694,8 +1694,8 @@
           "lpg": 49.69
         },
         "shell": {
-          "benzin": 79,
-          "dizel": 90.8,
+          "benzin": 79.1,
+          "dizel": 91,
           "lpg": 48
         },
         "po": {
@@ -1719,8 +1719,8 @@
           "lpg": 49.29
         },
         "shell": {
-          "benzin": 79.5,
-          "dizel": 91.4,
+          "benzin": 79.6,
+          "dizel": 91.6,
           "lpg": 48.19
         },
         "po": {
@@ -1744,8 +1744,8 @@
           "lpg": 49.49
         },
         "shell": {
-          "benzin": 79.9,
-          "dizel": 91.9,
+          "benzin": 80,
+          "dizel": 92,
           "lpg": 48.95
         },
         "po": {
@@ -1769,8 +1769,8 @@
           "lpg": 48.99
         },
         "shell": {
-          "benzin": 79.1,
-          "dizel": 90.9,
+          "benzin": 79.2,
+          "dizel": 91,
           "lpg": 48.58
         },
         "po": {
@@ -1794,8 +1794,8 @@
           "lpg": 49.89
         },
         "shell": {
-          "benzin": 79.9,
-          "dizel": 91.9,
+          "benzin": 80,
+          "dizel": 92.1,
           "lpg": 49.99
         },
         "po": {
@@ -1819,8 +1819,8 @@
           "lpg": 49.99
         },
         "shell": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 91.4,
           "lpg": 49.89
         },
         "po": {
@@ -1844,8 +1844,8 @@
           "lpg": 48.89
         },
         "shell": {
-          "benzin": 78.1,
-          "dizel": 90,
+          "benzin": 78.2,
+          "dizel": 90.1,
           "lpg": 47.37
         },
         "po": {
@@ -1869,8 +1869,8 @@
           "lpg": 49.99
         },
         "shell": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 91,
           "lpg": 48.39
         },
         "po": {
@@ -1891,11 +1891,11 @@
         "opet": {
           "benzin": 79.16,
           "dizel": 91.12,
-          "lpg": 49.99
+          "lpg": null
         },
         "shell": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 91.2,
           "lpg": 49.36
         },
         "po": {
@@ -1919,8 +1919,8 @@
           "lpg": 50.39
         },
         "shell": {
-          "benzin": 80,
-          "dizel": 91.9,
+          "benzin": 80.1,
+          "dizel": 92,
           "lpg": 49.42
         },
         "po": {
@@ -1944,8 +1944,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 79.2,
-          "dizel": 91,
+          "benzin": 79.3,
+          "dizel": 91.2,
           "lpg": 47.59
         },
         "po": {
@@ -1969,8 +1969,8 @@
           "lpg": 49.59
         },
         "shell": {
-          "benzin": 80,
-          "dizel": 91.9,
+          "benzin": 80.1,
+          "dizel": 92,
           "lpg": 51.31
         },
         "po": {
@@ -1994,8 +1994,8 @@
           "lpg": 48.99
         },
         "shell": {
-          "benzin": 78.1,
-          "dizel": 89.8,
+          "benzin": 78.2,
+          "dizel": 89.9,
           "lpg": 46.52
         },
         "po": {
@@ -2019,8 +2019,8 @@
           "lpg": 49.89
         },
         "shell": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 91.1,
           "lpg": 50.05
         },
         "po": {
@@ -2041,11 +2041,11 @@
         "opet": {
           "benzin": 78.69,
           "dizel": 90.44,
-          "lpg": 49.39
+          "lpg": null
         },
         "shell": {
-          "benzin": 78.6,
-          "dizel": 90.3,
+          "benzin": 78.7,
+          "dizel": 90.4,
           "lpg": 47.88
         },
         "po": {
