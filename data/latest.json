@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "yakit.php",
-  "fetched_at": "2026-12-30T10:44:27.075Z",
-  "price_date": "2026-12-30",
+  "fetched_at": "2026-12-31T10:54:23.408Z",
+  "price_date": "2026-12-31",
   "summary": {
     "cities_requested": 82,
     "cities_saved": 82,
@@ -15,22 +15,22 @@
       "stations": {
         "opet": {
           "benzin": 79.25,
-          "dizel": 91.19,
-          "lpg": 49.59
+          "dizel": 87.95,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.3,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 47.31
         },
         "po": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 88.1,
           "lpg": 46.91
         },
         "aytemiz": {
           "benzin": 79.13,
-          "dizel": 91.08,
+          "dizel": 87.93,
           "lpg": 46.98
         }
       }
@@ -40,22 +40,22 @@
       "stations": {
         "opet": {
           "benzin": 79.59,
-          "dizel": 91.56,
-          "lpg": 49.29
+          "dizel": 88.32,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.7,
-          "dizel": 91.6,
+          "dizel": 88.4,
           "lpg": 47.21
         },
         "po": {
-          "benzin": 79.6,
-          "dizel": 91.5,
+          "benzin": 79.7,
+          "dizel": 88.5,
           "lpg": 47.14
         },
         "aytemiz": {
           "benzin": 79.47,
-          "dizel": 91.48,
+          "dizel": 88.3,
           "lpg": 47.26
         }
       }
@@ -65,22 +65,22 @@
       "stations": {
         "opet": {
           "benzin": 79.52,
-          "dizel": 91.61,
-          "lpg": 49.29
+          "dizel": 88.37,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.6,
-          "dizel": 91.6,
+          "dizel": 88.4,
           "lpg": 49.29
         },
         "po": {
-          "benzin": 79.5,
-          "dizel": 91.5,
+          "benzin": 79.6,
+          "dizel": 88.4,
           "lpg": 46.5
         },
         "aytemiz": {
           "benzin": 79.4,
-          "dizel": 91.48,
+          "dizel": 88.35,
           "lpg": 46.85
         }
       }
@@ -90,22 +90,22 @@
       "stations": {
         "opet": {
           "benzin": 79.96,
-          "dizel": 91.93,
-          "lpg": 51.09
+          "dizel": 88.69,
+          "lpg": null
         },
         "shell": {
           "benzin": 80,
-          "dizel": 92,
+          "dizel": 88.8,
           "lpg": 51.92
         },
         "po": {
-          "benzin": 80,
-          "dizel": 91.9,
+          "benzin": 80.1,
+          "dizel": 88.9,
           "lpg": 48.49
         },
         "aytemiz": {
           "benzin": 79.84,
-          "dizel": 91.88,
+          "dizel": 88.67,
           "lpg": 48.65
         }
       }
@@ -115,22 +115,22 @@
       "stations": {
         "opet": {
           "benzin": 79.32,
-          "dizel": 91.26,
-          "lpg": 49.59
+          "dizel": 88.02,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.4,
-          "dizel": 91.3,
+          "dizel": 88.1,
           "lpg": 48.15
         },
         "po": {
-          "benzin": 79.3,
-          "dizel": 91.2,
+          "benzin": 79.4,
+          "dizel": 88.2,
           "lpg": 46.59
         },
         "aytemiz": {
           "benzin": 79.2,
-          "dizel": 91.18,
+          "dizel": 88,
           "lpg": 46.93
         }
       }
@@ -140,22 +140,22 @@
       "stations": {
         "opet": {
           "benzin": 79.01,
-          "dizel": 90.94,
-          "lpg": 49.99
+          "dizel": 87.7,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.1,
-          "dizel": 91,
+          "dizel": 87.8,
           "lpg": 48.32
         },
         "po": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 87.8,
           "lpg": 47.09
         },
         "aytemiz": {
           "benzin": 78.89,
-          "dizel": 90.88,
+          "dizel": 87.68,
           "lpg": 47.25
         }
       }
@@ -165,22 +165,22 @@
       "stations": {
         "opet": {
           "benzin": 78.41,
-          "dizel": 90.36,
-          "lpg": 49.59
+          "dizel": 87.12,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.5,
-          "dizel": 90.4,
+          "dizel": 87.2,
           "lpg": 48.12
         },
         "po": {
-          "benzin": 78.4,
-          "dizel": 90.3,
+          "benzin": 78.5,
+          "dizel": 87.2,
           "lpg": 46.59
         },
         "aytemiz": {
           "benzin": 78.29,
-          "dizel": 90.28,
+          "dizel": 87.1,
           "lpg": 46.71
         }
       }
@@ -190,22 +190,22 @@
       "stations": {
         "opet": {
           "benzin": 79.66,
-          "dizel": 91.67,
-          "lpg": 49.49
+          "dizel": 88.43,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.7,
-          "dizel": 91.7,
+          "dizel": 88.5,
           "lpg": 48.96
         },
         "po": {
-          "benzin": 79.6,
-          "dizel": 91.6,
+          "benzin": 79.7,
+          "dizel": 88.5,
           "lpg": 46.7
         },
         "aytemiz": {
           "benzin": 79.54,
-          "dizel": 91.58,
+          "dizel": 88.41,
           "lpg": 46.91
         }
       }
@@ -215,22 +215,22 @@
       "stations": {
         "opet": {
           "benzin": 79.48,
-          "dizel": 91.46,
-          "lpg": 50.99
+          "dizel": 88.22,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.5,
+          "dizel": 88.3,
           "lpg": 51.37
         },
         "po": {
-          "benzin": 79.5,
-          "dizel": 91.4,
+          "benzin": 79.6,
+          "dizel": 88.4,
           "lpg": 47.49
         },
         "aytemiz": {
           "benzin": 79.36,
-          "dizel": 91.38,
+          "dizel": 88.2,
           "lpg": 47.63
         }
       }
@@ -240,22 +240,22 @@
       "stations": {
         "opet": {
           "benzin": 79.31,
-          "dizel": 91.27,
-          "lpg": 50.69
+          "dizel": 88.03,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.4,
-          "dizel": 91.3,
+          "dizel": 88.1,
           "lpg": 49.57
         },
         "po": {
-          "benzin": 79.3,
-          "dizel": 91.2,
+          "benzin": 79.4,
+          "dizel": 88.2,
           "lpg": 47.99
         },
         "aytemiz": {
           "benzin": 79.19,
-          "dizel": 91.18,
+          "dizel": 88.01,
           "lpg": 48.07
         }
       }
@@ -265,22 +265,22 @@
       "stations": {
         "opet": {
           "benzin": 78.91,
-          "dizel": 90.9,
-          "lpg": 49.59
+          "dizel": 87.66,
+          "lpg": null
         },
         "shell": {
           "benzin": 79,
-          "dizel": 90.9,
+          "dizel": 87.7,
           "lpg": 47.38
         },
         "po": {
-          "benzin": 78.9,
-          "dizel": 90.8,
+          "benzin": 79,
+          "dizel": 87.7,
           "lpg": 46.6
         },
         "aytemiz": {
           "benzin": 78.79,
-          "dizel": 90.78,
+          "dizel": 87.64,
           "lpg": 46.8
         }
       }
@@ -290,22 +290,22 @@
       "stations": {
         "opet": {
           "benzin": 79.01,
-          "dizel": 90.99,
-          "lpg": 49.59
+          "dizel": 87.75,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.1,
-          "dizel": 91,
+          "dizel": 87.8,
           "lpg": 47.7
         },
         "po": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 87.8,
           "lpg": 46
         },
         "aytemiz": {
           "benzin": 78.89,
-          "dizel": 90.88,
+          "dizel": 87.73,
           "lpg": 46.17
         }
       }
@@ -315,22 +315,22 @@
       "stations": {
         "opet": {
           "benzin": 78.73,
-          "dizel": 90.49,
-          "lpg": 49.69
+          "dizel": 87.25,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.8,
-          "dizel": 90.5,
+          "dizel": 87.3,
           "lpg": 48.09
         },
         "po": {
-          "benzin": 78.8,
-          "dizel": 90.5,
+          "benzin": 79,
+          "dizel": 87.5,
           "lpg": 46.49
         },
         "aytemiz": {
           "benzin": 78.61,
-          "dizel": 90.48,
+          "dizel": 87.23,
           "lpg": 46.67
         }
       }
@@ -340,22 +340,22 @@
       "stations": {
         "opet": {
           "benzin": 79.89,
-          "dizel": 91.94,
-          "lpg": 49.49
+          "dizel": 88.7,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.9,
-          "dizel": 92,
+          "dizel": 88.8,
           "lpg": 49.12
         },
         "po": {
-          "benzin": 79.9,
-          "dizel": 91.9,
+          "benzin": 80,
+          "dizel": 88.8,
           "lpg": 47.44
         },
         "aytemiz": {
           "benzin": 79.77,
-          "dizel": 91.88,
+          "dizel": 88.68,
           "lpg": 47.62
         }
       }
@@ -365,22 +365,22 @@
       "stations": {
         "opet": {
           "benzin": 79.18,
-          "dizel": 91.15,
-          "lpg": 50.29
+          "dizel": 87.91,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.3,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 49.15
         },
         "po": {
-          "benzin": 79.3,
-          "dizel": 91.2,
+          "benzin": 79.4,
+          "dizel": 88.2,
           "lpg": 47.79
         },
         "aytemiz": {
           "benzin": 79.06,
-          "dizel": 91.18,
+          "dizel": 87.89,
           "lpg": 47.94
         }
       }
@@ -390,22 +390,22 @@
       "stations": {
         "opet": {
           "benzin": 78.38,
-          "dizel": 90.11,
-          "lpg": 48.49
+          "dizel": 86.87,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.5,
-          "dizel": 90.1,
+          "dizel": 86.9,
           "lpg": 47.76
         },
         "po": {
-          "benzin": 78.4,
-          "dizel": 90.1,
+          "benzin": 78.6,
+          "dizel": 87.1,
           "lpg": 45.9
         },
         "aytemiz": {
           "benzin": 78.26,
-          "dizel": 90.08,
+          "dizel": 86.85,
           "lpg": 46.04
         }
       }
@@ -415,22 +415,22 @@
       "stations": {
         "opet": {
           "benzin": 79.98,
-          "dizel": 92.03,
-          "lpg": 49.59
+          "dizel": 88.79,
+          "lpg": null
         },
         "shell": {
           "benzin": 80,
-          "dizel": 92,
+          "dizel": 88.8,
           "lpg": 50.58
         },
         "po": {
-          "benzin": 80,
-          "dizel": 92,
+          "benzin": 80.1,
+          "dizel": 88.9,
           "lpg": 47.59
         },
         "aytemiz": {
           "benzin": 79.86,
-          "dizel": 91.98,
+          "dizel": 88.77,
           "lpg": 47.82
         }
       }
@@ -440,22 +440,22 @@
       "stations": {
         "opet": {
           "benzin": 80.03,
-          "dizel": 92.09,
-          "lpg": 49.59
+          "dizel": 88.85,
+          "lpg": null
         },
         "shell": {
           "benzin": 80.1,
-          "dizel": 92.1,
+          "dizel": 88.9,
           "lpg": 50.69
         },
         "po": {
-          "benzin": 80.1,
-          "dizel": 92,
+          "benzin": 80.2,
+          "dizel": 89,
           "lpg": 47.21
         },
         "aytemiz": {
           "benzin": 79.91,
-          "dizel": 91.98,
+          "dizel": 88.83,
           "lpg": 47.45
         }
       }
@@ -465,22 +465,22 @@
       "stations": {
         "opet": {
           "benzin": 78.5,
-          "dizel": 90.23,
-          "lpg": 48.99
+          "dizel": 86.99,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.6,
-          "dizel": 90.2,
+          "dizel": 87,
           "lpg": 47.3
         },
         "po": {
-          "benzin": 78.5,
-          "dizel": 90.2,
+          "benzin": 78.7,
+          "dizel": 87.2,
           "lpg": 46.29
         },
         "aytemiz": {
           "benzin": 78.38,
-          "dizel": 90.08,
+          "dizel": 86.97,
           "lpg": 46.46
         }
       }
@@ -490,22 +490,22 @@
       "stations": {
         "opet": {
           "benzin": 79.47,
-          "dizel": 91.51,
-          "lpg": 49.49
+          "dizel": 88.27,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.5,
+          "dizel": 88.3,
           "lpg": 48.48
         },
         "po": {
-          "benzin": 79.5,
-          "dizel": 91.5,
+          "benzin": 79.6,
+          "dizel": 88.4,
           "lpg": 46.7
         },
         "aytemiz": {
           "benzin": 79.35,
-          "dizel": 91.48,
+          "dizel": 88.25,
           "lpg": 46.86
         }
       }
@@ -515,22 +515,22 @@
       "stations": {
         "opet": {
           "benzin": 78.5,
-          "dizel": 90.25,
-          "lpg": 48.99
+          "dizel": 87.01,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.6,
-          "dizel": 90.3,
+          "dizel": 87.1,
           "lpg": 47.6
         },
         "po": {
-          "benzin": 78.5,
-          "dizel": 90.2,
+          "benzin": 78.7,
+          "dizel": 87.2,
           "lpg": 45.9
         },
         "aytemiz": {
           "benzin": 78.38,
-          "dizel": 90.18,
+          "dizel": 86.99,
           "lpg": 46.05
         }
       }
@@ -540,22 +540,22 @@
       "stations": {
         "opet": {
           "benzin": 79.07,
-          "dizel": 91.03,
-          "lpg": 47.99
+          "dizel": 87.79,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.1,
-          "dizel": 91,
+          "dizel": 87.8,
           "lpg": 47.61
         },
         "po": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 87.8,
           "lpg": 46.1
         },
         "aytemiz": {
           "benzin": 78.95,
-          "dizel": 90.88,
+          "dizel": 87.77,
           "lpg": 46.38
         }
       }
@@ -565,22 +565,22 @@
       "stations": {
         "opet": {
           "benzin": 78.82,
-          "dizel": 90.77,
-          "lpg": 49.89
+          "dizel": 87.53,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.9,
-          "dizel": 90.8,
+          "dizel": 87.6,
           "lpg": 48.16
         },
         "po": {
-          "benzin": 78.8,
-          "dizel": 90.7,
+          "benzin": 78.9,
+          "dizel": 87.6,
           "lpg": 46.79
         },
         "aytemiz": {
           "benzin": 78.7,
-          "dizel": 90.68,
+          "dizel": 87.51,
           "lpg": 46.97
         }
       }
@@ -590,22 +590,22 @@
       "stations": {
         "opet": {
           "benzin": 79.02,
-          "dizel": 90.94,
-          "lpg": 49.59
+          "dizel": 87.7,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.1,
-          "dizel": 91,
+          "dizel": 87.8,
           "lpg": 48.93
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 87.9,
           "lpg": 46.69
         },
         "aytemiz": {
           "benzin": 78.9,
-          "dizel": 90.88,
+          "dizel": 87.68,
           "lpg": 46.81
         }
       }
@@ -615,22 +615,22 @@
       "stations": {
         "opet": {
           "benzin": 79.17,
-          "dizel": 91.18,
-          "lpg": 49.49
+          "dizel": 87.94,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.3,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 47.87
         },
         "po": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 88,
           "lpg": 46.4
         },
         "aytemiz": {
           "benzin": 79.05,
-          "dizel": 91.08,
+          "dizel": 87.92,
           "lpg": 46.48
         }
       }
@@ -640,22 +640,22 @@
       "stations": {
         "opet": {
           "benzin": 79.88,
-          "dizel": 91.94,
-          "lpg": 48.99
+          "dizel": 88.7,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.9,
-          "dizel": 92,
+          "dizel": 88.8,
           "lpg": 49.03
         },
         "po": {
-          "benzin": 79.9,
-          "dizel": 91.9,
+          "benzin": 80,
+          "dizel": 88.8,
           "lpg": 47.56
         },
         "aytemiz": {
           "benzin": 79.76,
-          "dizel": 91.88,
+          "dizel": 88.68,
           "lpg": 47.76
         }
       }
@@ -665,22 +665,22 @@
       "stations": {
         "opet": {
           "benzin": 78.34,
-          "dizel": 90.08,
-          "lpg": 49.19
+          "dizel": 86.84,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.4,
-          "dizel": 90.1,
+          "dizel": 86.9,
           "lpg": 46.82
         },
         "po": {
-          "benzin": 78.3,
-          "dizel": 90,
+          "benzin": 78.5,
+          "dizel": 87,
           "lpg": 46.29
         },
         "aytemiz": {
           "benzin": 78.22,
-          "dizel": 89.98,
+          "dizel": 86.82,
           "lpg": 46.49
         }
       }
@@ -690,22 +690,22 @@
       "stations": {
         "opet": {
           "benzin": 78.54,
-          "dizel": 90.51,
-          "lpg": 49.79
+          "dizel": 87.27,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.6,
-          "dizel": 90.5,
+          "dizel": 87.3,
           "lpg": 47.74
         },
         "po": {
-          "benzin": 78.5,
-          "dizel": 90.4,
+          "benzin": 78.6,
+          "dizel": 87.3,
           "lpg": 46.6
         },
         "aytemiz": {
           "benzin": 78.42,
-          "dizel": 90.38,
+          "dizel": 87.25,
           "lpg": 46.76
         }
       }
@@ -715,22 +715,22 @@
       "stations": {
         "opet": {
           "benzin": 80.03,
-          "dizel": 92.07,
-          "lpg": 49.49
+          "dizel": 88.83,
+          "lpg": null
         },
         "shell": {
           "benzin": 80.1,
-          "dizel": 92.1,
+          "dizel": 88.9,
           "lpg": 49.09
         },
         "po": {
-          "benzin": 80.1,
-          "dizel": 92,
+          "benzin": 80.2,
+          "dizel": 89,
           "lpg": 47.11
         },
         "aytemiz": {
           "benzin": 79.91,
-          "dizel": 91.88,
+          "dizel": 88.81,
           "lpg": 47.27
         }
       }
@@ -740,22 +740,22 @@
       "stations": {
         "opet": {
           "benzin": 79.42,
-          "dizel": 91.39,
-          "lpg": 50.09
+          "dizel": 88.15,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.4,
+          "dizel": 88.2,
           "lpg": 50.58
         },
         "po": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 88.3,
           "lpg": 47.99
         },
         "aytemiz": {
           "benzin": 79.3,
-          "dizel": 91.28,
+          "dizel": 88.13,
           "lpg": 48.15
         }
       }
@@ -765,22 +765,22 @@
       "stations": {
         "opet": {
           "benzin": 79.47,
-          "dizel": 91.45,
-          "lpg": 50.19
+          "dizel": 88.21,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.5,
+          "dizel": 88.3,
           "lpg": 50.84
         },
         "po": {
-          "benzin": 79.4,
-          "dizel": 91.4,
+          "benzin": 79.5,
+          "dizel": 88.3,
           "lpg": 47.69
         },
         "aytemiz": {
           "benzin": 79.35,
-          "dizel": 91.28,
+          "dizel": 88.19,
           "lpg": 47.86
         }
       }
@@ -790,22 +790,22 @@
       "stations": {
         "opet": {
           "benzin": 78.69,
-          "dizel": 90.44,
-          "lpg": 49.59
+          "dizel": 87.2,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.7,
-          "dizel": 90.5,
+          "dizel": 87.3,
           "lpg": 48.2
         },
         "po": {
-          "benzin": 78.6,
-          "dizel": 90.3,
+          "benzin": 78.8,
+          "dizel": 87.3,
           "lpg": 46
         },
         "aytemiz": {
           "benzin": 78.57,
-          "dizel": 90.28,
+          "dizel": 87.18,
           "lpg": 46.22
         }
       }
@@ -815,22 +815,22 @@
       "stations": {
         "opet": {
           "benzin": 79.39,
-          "dizel": 91.32,
-          "lpg": 49.59
+          "dizel": 88.08,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.4,
-          "dizel": 91.3,
+          "dizel": 88.1,
           "lpg": 47.04
         },
         "po": {
-          "benzin": 79.3,
-          "dizel": 91.2,
+          "benzin": 79.4,
+          "dizel": 88.2,
           "lpg": 46.71
         },
         "aytemiz": {
           "benzin": 79.27,
-          "dizel": 91.18,
+          "dizel": 88.06,
           "lpg": 46.85
         }
       }
@@ -840,22 +840,22 @@
       "stations": {
         "opet": {
           "benzin": 79.23,
-          "dizel": 91.21,
-          "lpg": 49.89
+          "dizel": 87.97,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.3,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 48.04
         },
         "po": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 88.1,
           "lpg": 47.29
         },
         "aytemiz": {
           "benzin": 79.11,
-          "dizel": 91.08,
+          "dizel": 87.95,
           "lpg": 47.44
         }
       }
@@ -865,22 +865,22 @@
       "stations": {
         "opet": {
           "benzin": 79.19,
-          "dizel": 91.15,
-          "lpg": 50.59
+          "dizel": 87.91,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.2,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 48.45
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 88,
           "lpg": 47.29
         },
         "aytemiz": {
           "benzin": 79.07,
-          "dizel": 90.98,
+          "dizel": 87.89,
           "lpg": 47.44
         }
       }
@@ -890,22 +890,22 @@
       "stations": {
         "opet": {
           "benzin": 80.04,
-          "dizel": 92.09,
-          "lpg": 50.49
+          "dizel": 88.85,
+          "lpg": null
         },
         "shell": {
           "benzin": 80.1,
-          "dizel": 92.1,
+          "dizel": 88.9,
           "lpg": null
         },
         "po": {
-          "benzin": 80.1,
-          "dizel": 92,
+          "benzin": 80.2,
+          "dizel": 89,
           "lpg": 48.27
         },
         "aytemiz": {
           "benzin": 79.92,
-          "dizel": 91.98,
+          "dizel": 88.83,
           "lpg": 48.41
         }
       }
@@ -915,22 +915,22 @@
       "stations": {
         "opet": {
           "benzin": 79.15,
-          "dizel": 91.11,
-          "lpg": 49.59
+          "dizel": 87.87,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.2,
-          "dizel": 91.1,
+          "dizel": 87.9,
           "lpg": 46.5
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 88,
           "lpg": 46.81
         },
         "aytemiz": {
           "benzin": 79.03,
-          "dizel": 90.98,
+          "dizel": 87.85,
           "lpg": 46.94
         }
       }
@@ -940,22 +940,22 @@
       "stations": {
         "opet": {
           "benzin": 79.96,
-          "dizel": 91.92,
-          "lpg": 51.19
+          "dizel": 88.68,
+          "lpg": null
         },
         "shell": {
           "benzin": 80.1,
-          "dizel": 91.9,
+          "dizel": 88.7,
           "lpg": 52
         },
         "po": {
-          "benzin": 80,
-          "dizel": 91.9,
+          "benzin": 80.1,
+          "dizel": 88.9,
           "lpg": 48.49
         },
         "aytemiz": {
           "benzin": 79.84,
-          "dizel": 91.88,
+          "dizel": 88.66,
           "lpg": 48.7
         }
       }
@@ -965,22 +965,22 @@
       "stations": {
         "opet": {
           "benzin": 79.52,
-          "dizel": 91.57,
-          "lpg": 49.49
+          "dizel": 88.33,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.6,
-          "dizel": 91.6,
+          "dizel": 88.4,
           "lpg": 48.63
         },
         "po": {
-          "benzin": 79.5,
-          "dizel": 91.5,
+          "benzin": 79.6,
+          "dizel": 88.4,
           "lpg": 46.6
         },
         "aytemiz": {
           "benzin": 79.4,
-          "dizel": 91.48,
+          "dizel": 88.31,
           "lpg": 46.72
         }
       }
@@ -990,22 +990,22 @@
       "stations": {
         "opet": {
           "benzin": 77.26,
-          "dizel": 89.17,
-          "lpg": 48.99
+          "dizel": 85.93,
+          "lpg": null
         },
         "shell": {
           "benzin": 77.5,
-          "dizel": 89.3,
+          "dizel": 86.1,
           "lpg": 47.34
         },
         "po": {
-          "benzin": 77.2,
-          "dizel": 89.1,
+          "benzin": 77.3,
+          "dizel": 86,
           "lpg": 45.9
         },
         "aytemiz": {
           "benzin": 77.14,
-          "dizel": 88.98,
+          "dizel": 85.91,
           "lpg": 46.42
         }
       }
@@ -1015,22 +1015,22 @@
       "stations": {
         "opet": {
           "benzin": 77.41,
-          "dizel": 89.29,
-          "lpg": 49.49
+          "dizel": 86.05,
+          "lpg": null
         },
         "shell": {
           "benzin": 77.5,
-          "dizel": 89.3,
+          "dizel": 86.1,
           "lpg": 47.34
         },
         "po": {
-          "benzin": 77.4,
-          "dizel": 89.2,
+          "benzin": 77.5,
+          "dizel": 86.1,
           "lpg": 46.5
         },
         "aytemiz": {
           "benzin": 77.29,
-          "dizel": 89.18,
+          "dizel": 86.03,
           "lpg": 46.71
         }
       }
@@ -1040,22 +1040,22 @@
       "stations": {
         "opet": {
           "benzin": 78.7,
-          "dizel": 90.67,
-          "lpg": 49.59
+          "dizel": 87.43,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.7,
-          "dizel": 90.7,
+          "dizel": 87.5,
           "lpg": 47.3
         },
         "po": {
-          "benzin": 78.7,
-          "dizel": 90.6,
+          "benzin": 78.8,
+          "dizel": 87.5,
           "lpg": 46.5
         },
         "aytemiz": {
           "benzin": 78.58,
-          "dizel": 90.48,
+          "dizel": 87.41,
           "lpg": 46.76
         }
       }
@@ -1065,22 +1065,22 @@
       "stations": {
         "opet": {
           "benzin": 79.37,
-          "dizel": 91.35,
-          "lpg": 49.59
+          "dizel": 88.11,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.4,
+          "dizel": 88.2,
           "lpg": 47.02
         },
         "po": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 88.3,
           "lpg": 46.84
         },
         "aytemiz": {
           "benzin": 79.25,
-          "dizel": 91.28,
+          "dizel": 88.09,
           "lpg": 46.94
         }
       }
@@ -1090,22 +1090,22 @@
       "stations": {
         "opet": {
           "benzin": 78.75,
-          "dizel": 90.5,
-          "lpg": 48.49
+          "dizel": 87.26,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.8,
-          "dizel": 90.5,
+          "dizel": 87.3,
           "lpg": 47.59
         },
         "po": {
-          "benzin": 78.8,
-          "dizel": 90.5,
+          "benzin": 79,
+          "dizel": 87.5,
           "lpg": 46.29
         },
         "aytemiz": {
           "benzin": 78.63,
-          "dizel": 90.48,
+          "dizel": 87.24,
           "lpg": 46.48
         }
       }
@@ -1115,22 +1115,22 @@
       "stations": {
         "opet": {
           "benzin": 79.3,
-          "dizel": 91.26,
-          "lpg": 49.79
+          "dizel": 88.02,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.4,
-          "dizel": 91.3,
+          "dizel": 88.1,
           "lpg": 47.89
         },
         "po": {
-          "benzin": 79.3,
-          "dizel": 91.2,
+          "benzin": 79.4,
+          "dizel": 88.2,
           "lpg": 47.11
         },
         "aytemiz": {
           "benzin": 79.18,
-          "dizel": 91.18,
+          "dizel": 88,
           "lpg": 47.21
         }
       }
@@ -1140,22 +1140,22 @@
       "stations": {
         "opet": {
           "benzin": 79.48,
-          "dizel": 91.45,
-          "lpg": 51.09
+          "dizel": 88.21,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.5,
+          "dizel": 88.3,
           "lpg": 51.32
         },
         "po": {
-          "benzin": 79.5,
-          "dizel": 91.4,
+          "benzin": 79.6,
+          "dizel": 88.4,
           "lpg": 47.59
         },
         "aytemiz": {
           "benzin": 79.36,
-          "dizel": 91.38,
+          "dizel": 88.19,
           "lpg": 47.69
         }
       }
@@ -1165,22 +1165,22 @@
       "stations": {
         "opet": {
           "benzin": 79.12,
-          "dizel": 91.04,
-          "lpg": 49.49
+          "dizel": 87.8,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.2,
-          "dizel": 91.1,
+          "dizel": 87.9,
           "lpg": 50.04
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 87.9,
           "lpg": 47.29
         },
         "aytemiz": {
           "benzin": 79,
-          "dizel": 90.98,
+          "dizel": 87.78,
           "lpg": 47.53
         }
       }
@@ -1190,22 +1190,22 @@
       "stations": {
         "opet": {
           "benzin": 79.42,
-          "dizel": 91.37,
-          "lpg": 49.49
+          "dizel": 88.13,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.4,
+          "dizel": 88.2,
           "lpg": 48.27
         },
         "po": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 88.2,
           "lpg": 46.59
         },
         "aytemiz": {
           "benzin": 79.3,
-          "dizel": 91.28,
+          "dizel": 88.11,
           "lpg": 46.83
         }
       }
@@ -1215,22 +1215,22 @@
       "stations": {
         "opet": {
           "benzin": 79.12,
-          "dizel": 91.09,
+          "dizel": 87.85,
           "lpg": null
         },
         "shell": {
           "benzin": 79.2,
-          "dizel": 91.1,
+          "dizel": 87.9,
           "lpg": 46.6
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 88,
           "lpg": 47.11
         },
         "aytemiz": {
           "benzin": 79,
-          "dizel": 90.98,
+          "dizel": 87.83,
           "lpg": 47.31
         }
       }
@@ -1240,22 +1240,22 @@
       "stations": {
         "opet": {
           "benzin": 78.72,
-          "dizel": 90.66,
+          "dizel": 87.42,
           "lpg": null
         },
         "shell": {
           "benzin": 78.8,
-          "dizel": 90.7,
+          "dizel": 87.5,
           "lpg": 47.44
         },
         "po": {
-          "benzin": 78.7,
-          "dizel": 90.6,
+          "benzin": 78.8,
+          "dizel": 87.5,
           "lpg": 46.49
         },
         "aytemiz": {
           "benzin": 78.6,
-          "dizel": 90.58,
+          "dizel": 87.4,
           "lpg": 46.55
         }
       }
@@ -1265,22 +1265,22 @@
       "stations": {
         "opet": {
           "benzin": 78.53,
-          "dizel": 90.49,
-          "lpg": 49.79
+          "dizel": 87.25,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.6,
-          "dizel": 90.5,
+          "dizel": 87.3,
           "lpg": 47.15
         },
         "po": {
-          "benzin": 78.5,
-          "dizel": 90.4,
+          "benzin": 78.6,
+          "dizel": 87.3,
           "lpg": 46.5
         },
         "aytemiz": {
           "benzin": 78.41,
-          "dizel": 90.38,
+          "dizel": 87.23,
           "lpg": 46.64
         }
       }
@@ -1290,22 +1290,22 @@
       "stations": {
         "opet": {
           "benzin": 78.76,
-          "dizel": 90.72,
-          "lpg": 49.59
+          "dizel": 87.48,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.8,
-          "dizel": 90.7,
+          "dizel": 87.5,
           "lpg": 48.35
         },
         "po": {
-          "benzin": 78.7,
-          "dizel": 90.6,
+          "benzin": 78.8,
+          "dizel": 87.5,
           "lpg": 46.49
         },
         "aytemiz": {
           "benzin": 78.64,
-          "dizel": 90.58,
+          "dizel": 87.46,
           "lpg": 46.61
         }
       }
@@ -1315,22 +1315,22 @@
       "stations": {
         "opet": {
           "benzin": 77.86,
-          "dizel": 89.61,
-          "lpg": 49.09
+          "dizel": 86.37,
+          "lpg": null
         },
         "shell": {
           "benzin": 77.9,
-          "dizel": 89.6,
+          "dizel": 86.4,
           "lpg": 46.89
         },
         "po": {
-          "benzin": 77.8,
-          "dizel": 89.5,
+          "benzin": 78,
+          "dizel": 86.5,
           "lpg": 45.7
         },
         "aytemiz": {
           "benzin": 77.74,
-          "dizel": 89.48,
+          "dizel": 86.35,
           "lpg": 45.83
         }
       }
@@ -1340,22 +1340,22 @@
       "stations": {
         "opet": {
           "benzin": 79.43,
-          "dizel": 91.52,
-          "lpg": 49.59
+          "dizel": 88.28,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.6,
+          "dizel": 88.4,
           "lpg": 48.88
         },
         "po": {
-          "benzin": 79.4,
-          "dizel": 91.4,
+          "benzin": 79.6,
+          "dizel": 88.4,
           "lpg": 46.59
         },
         "aytemiz": {
           "benzin": 79.31,
-          "dizel": 91.38,
+          "dizel": 88.26,
           "lpg": 46.72
         }
       }
@@ -1365,22 +1365,22 @@
       "stations": {
         "opet": {
           "benzin": 79.37,
-          "dizel": 91.12,
+          "dizel": 87.88,
           "lpg": null
         },
         "shell": {
           "benzin": 79.4,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 47.87
         },
         "po": {
-          "benzin": 79.3,
-          "dizel": 91,
+          "benzin": 79.5,
+          "dizel": 88,
           "lpg": 46.6
         },
         "aytemiz": {
           "benzin": 79.25,
-          "dizel": 90.98,
+          "dizel": 87.86,
           "lpg": 46.73
         }
       }
@@ -1390,22 +1390,22 @@
       "stations": {
         "opet": {
           "benzin": 79.59,
-          "dizel": 91.55,
-          "lpg": 49.49
+          "dizel": 88.31,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.7,
-          "dizel": 91.6,
+          "dizel": 88.4,
           "lpg": 48.22
         },
         "po": {
-          "benzin": 79.6,
-          "dizel": 91.5,
+          "benzin": 79.7,
+          "dizel": 88.5,
           "lpg": 47.07
         },
         "aytemiz": {
           "benzin": 79.47,
-          "dizel": 91.38,
+          "dizel": 88.29,
           "lpg": 47.19
         }
       }
@@ -1415,22 +1415,22 @@
       "stations": {
         "opet": {
           "benzin": 78.78,
-          "dizel": 90.74,
-          "lpg": 49.59
+          "dizel": 87.5,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.8,
-          "dizel": 90.8,
+          "dizel": 87.6,
           "lpg": 47.22
         },
         "po": {
-          "benzin": 78.8,
-          "dizel": 90.7,
+          "benzin": 78.9,
+          "dizel": 87.6,
           "lpg": 46.5
         },
         "aytemiz": {
           "benzin": 78.66,
-          "dizel": 90.58,
+          "dizel": 87.48,
           "lpg": 46.63
         }
       }
@@ -1440,22 +1440,22 @@
       "stations": {
         "opet": {
           "benzin": 79.9,
-          "dizel": 91.95,
-          "lpg": 48.99
+          "dizel": 88.71,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.9,
-          "dizel": 92,
+          "dizel": 88.8,
           "lpg": 49.27
         },
         "po": {
-          "benzin": 79.9,
-          "dizel": 91.9,
+          "benzin": 80,
+          "dizel": 88.8,
           "lpg": 47.24
         },
         "aytemiz": {
           "benzin": 79.78,
-          "dizel": 91.88,
+          "dizel": 88.69,
           "lpg": 47.49
         }
       }
@@ -1465,22 +1465,22 @@
       "stations": {
         "opet": {
           "benzin": 79.24,
-          "dizel": 91.18,
-          "lpg": 49.39
+          "dizel": 87.94,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.3,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 48.16
         },
         "po": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 88.1,
           "lpg": 47.21
         },
         "aytemiz": {
           "benzin": 79.12,
-          "dizel": 91.08,
+          "dizel": 87.92,
           "lpg": 47.32
         }
       }
@@ -1490,22 +1490,22 @@
       "stations": {
         "opet": {
           "benzin": 79.18,
-          "dizel": 91.17,
-          "lpg": 49.59
+          "dizel": 87.93,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.3,
-          "dizel": 91.3,
+          "dizel": 88.1,
           "lpg": 48.8
         },
         "po": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 88,
           "lpg": 46.5
         },
         "aytemiz": {
           "benzin": 79.06,
-          "dizel": 91.08,
+          "dizel": 87.91,
           "lpg": 46.82
         }
       }
@@ -1515,22 +1515,22 @@
       "stations": {
         "opet": {
           "benzin": 80.03,
-          "dizel": 92.07,
-          "lpg": 49.59
+          "dizel": 88.83,
+          "lpg": null
         },
         "shell": {
           "benzin": 80.1,
-          "dizel": 92.1,
+          "dizel": 88.9,
           "lpg": 50.58
         },
         "po": {
-          "benzin": 80,
-          "dizel": 92,
+          "benzin": 80.1,
+          "dizel": 88.9,
           "lpg": 47.58
         },
         "aytemiz": {
           "benzin": 79.91,
-          "dizel": 91.88,
+          "dizel": 88.81,
           "lpg": 47.95
         }
       }
@@ -1540,22 +1540,22 @@
       "stations": {
         "opet": {
           "benzin": 79.32,
-          "dizel": 91.28,
-          "lpg": 49.59
+          "dizel": 88.04,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.4,
-          "dizel": 91.3,
+          "dizel": 88.1,
           "lpg": 48.31
         },
         "po": {
-          "benzin": 79.3,
-          "dizel": 91.2,
+          "benzin": 79.4,
+          "dizel": 88.1,
           "lpg": 46.59
         },
         "aytemiz": {
           "benzin": 79.2,
-          "dizel": 91.18,
+          "dizel": 88.02,
           "lpg": 46.64
         }
       }
@@ -1565,22 +1565,22 @@
       "stations": {
         "opet": {
           "benzin": 79.24,
-          "dizel": 91.19,
+          "dizel": 87.95,
           "lpg": null
         },
         "shell": {
           "benzin": 79.3,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 47.39
         },
         "po": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 88.1,
           "lpg": 46.29
         },
         "aytemiz": {
           "benzin": 79.12,
-          "dizel": 91.08,
+          "dizel": 87.93,
           "lpg": 46.59
         }
       }
@@ -1590,22 +1590,22 @@
       "stations": {
         "opet": {
           "benzin": 79.03,
-          "dizel": 90.94,
-          "lpg": 49.99
+          "dizel": 87.7,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.1,
-          "dizel": 91,
+          "dizel": 87.8,
           "lpg": 48.01
         },
         "po": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 87.8,
           "lpg": 46.89
         },
         "aytemiz": {
           "benzin": 78.91,
-          "dizel": 90.88,
+          "dizel": 87.68,
           "lpg": 46.99
         }
       }
@@ -1615,22 +1615,22 @@
       "stations": {
         "opet": {
           "benzin": 79.13,
-          "dizel": 91.1,
-          "lpg": 49.59
+          "dizel": 87.86,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.2,
-          "dizel": 91.1,
+          "dizel": 87.9,
           "lpg": 45.05
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 88,
           "lpg": 47.34
         },
         "aytemiz": {
           "benzin": 79.01,
-          "dizel": 90.98,
+          "dizel": 87.84,
           "lpg": 47.5
         }
       }
@@ -1640,22 +1640,22 @@
       "stations": {
         "opet": {
           "benzin": 79.17,
-          "dizel": 91.13,
-          "lpg": 50.59
+          "dizel": 87.89,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.2,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 49.29
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 88,
           "lpg": 47.29
         },
         "aytemiz": {
           "benzin": 79.05,
-          "dizel": 90.98,
+          "dizel": 87.87,
           "lpg": 47.41
         }
       }
@@ -1665,22 +1665,22 @@
       "stations": {
         "opet": {
           "benzin": 78.18,
-          "dizel": 89.91,
+          "dizel": 86.67,
           "lpg": null
         },
         "shell": {
           "benzin": 78.2,
-          "dizel": 89.9,
+          "dizel": 86.7,
           "lpg": 46.99
         },
         "po": {
-          "benzin": 78.1,
-          "dizel": 89.8,
+          "benzin": 78.3,
+          "dizel": 86.8,
           "lpg": 45.8
         },
         "aytemiz": {
           "benzin": 78.06,
-          "dizel": 89.78,
+          "dizel": 86.65,
           "lpg": 45.95
         }
       }
@@ -1690,22 +1690,22 @@
       "stations": {
         "opet": {
           "benzin": 79,
-          "dizel": 90.93,
-          "lpg": 49.69
+          "dizel": 87.69,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.1,
-          "dizel": 91,
+          "dizel": 87.8,
           "lpg": 48
         },
         "po": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 87.8,
           "lpg": 46.89
         },
         "aytemiz": {
           "benzin": 78.88,
-          "dizel": 90.88,
+          "dizel": 87.67,
           "lpg": 47.05
         }
       }
@@ -1715,22 +1715,22 @@
       "stations": {
         "opet": {
           "benzin": 79.57,
-          "dizel": 91.53,
-          "lpg": 49.29
+          "dizel": 88.29,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.6,
-          "dizel": 91.6,
+          "dizel": 88.4,
           "lpg": 48.19
         },
         "po": {
-          "benzin": 79.5,
-          "dizel": 91.4,
+          "benzin": 79.6,
+          "dizel": 88.4,
           "lpg": 47.09
         },
         "aytemiz": {
           "benzin": 79.45,
-          "dizel": 91.38,
+          "dizel": 88.27,
           "lpg": 47.22
         }
       }
@@ -1740,22 +1740,22 @@
       "stations": {
         "opet": {
           "benzin": 79.93,
-          "dizel": 91.98,
-          "lpg": 49.49
+          "dizel": 88.74,
+          "lpg": null
         },
         "shell": {
           "benzin": 80,
-          "dizel": 92,
+          "dizel": 88.8,
           "lpg": 48.95
         },
         "po": {
-          "benzin": 79.9,
-          "dizel": 91.9,
+          "benzin": 80,
+          "dizel": 88.8,
           "lpg": 47.34
         },
         "aytemiz": {
           "benzin": 79.81,
-          "dizel": 91.88,
+          "dizel": 88.72,
           "lpg": 47.6
         }
       }
@@ -1765,22 +1765,22 @@
       "stations": {
         "opet": {
           "benzin": 79.06,
-          "dizel": 90.99,
-          "lpg": 48.99
+          "dizel": 87.75,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.2,
-          "dizel": 91,
+          "dizel": 87.8,
           "lpg": 48.58
         },
         "po": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 87.8,
           "lpg": 47.19
         },
         "aytemiz": {
           "benzin": 78.94,
-          "dizel": 90.88,
+          "dizel": 87.73,
           "lpg": 47.36
         }
       }
@@ -1790,22 +1790,22 @@
       "stations": {
         "opet": {
           "benzin": 80.01,
-          "dizel": 92.07,
-          "lpg": 49.89
+          "dizel": 88.83,
+          "lpg": null
         },
         "shell": {
           "benzin": 80,
-          "dizel": 92.1,
+          "dizel": 88.9,
           "lpg": 49.99
         },
         "po": {
-          "benzin": 80,
-          "dizel": 92,
+          "benzin": 80.1,
+          "dizel": 88.9,
           "lpg": 47.65
         },
         "aytemiz": {
           "benzin": 79.89,
-          "dizel": 91.98,
+          "dizel": 88.81,
           "lpg": 47.8
         }
       }
@@ -1815,22 +1815,22 @@
       "stations": {
         "opet": {
           "benzin": 79.42,
-          "dizel": 91.35,
-          "lpg": 49.99
+          "dizel": 88.11,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.5,
-          "dizel": 91.4,
+          "dizel": 88.2,
           "lpg": 49.89
         },
         "po": {
-          "benzin": 79.4,
-          "dizel": 91.3,
+          "benzin": 79.5,
+          "dizel": 88.2,
           "lpg": 46.99
         },
         "aytemiz": {
           "benzin": 79.3,
-          "dizel": 91.28,
+          "dizel": 88.09,
           "lpg": 47.15
         }
       }
@@ -1840,22 +1840,22 @@
       "stations": {
         "opet": {
           "benzin": 78.13,
-          "dizel": 90.09,
-          "lpg": 48.89
+          "dizel": 86.85,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.2,
-          "dizel": 90.1,
+          "dizel": 86.9,
           "lpg": 47.37
         },
         "po": {
-          "benzin": 78.1,
-          "dizel": 90,
+          "benzin": 78.2,
+          "dizel": 86.9,
           "lpg": 46.4
         },
         "aytemiz": {
           "benzin": 78.01,
-          "dizel": 89.98,
+          "dizel": 86.83,
           "lpg": 46.45
         }
       }
@@ -1865,22 +1865,22 @@
       "stations": {
         "opet": {
           "benzin": 79.06,
-          "dizel": 90.99,
-          "lpg": 49.99
+          "dizel": 87.75,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.1,
-          "dizel": 91,
+          "dizel": 87.8,
           "lpg": 48.39
         },
         "po": {
-          "benzin": 79,
-          "dizel": 90.9,
+          "benzin": 79.1,
+          "dizel": 87.8,
           "lpg": 47.29
         },
         "aytemiz": {
           "benzin": 78.94,
-          "dizel": 90.88,
+          "dizel": 87.73,
           "lpg": 47.35
         }
       }
@@ -1890,22 +1890,22 @@
       "stations": {
         "opet": {
           "benzin": 79.16,
-          "dizel": 91.12,
+          "dizel": 87.88,
           "lpg": null
         },
         "shell": {
           "benzin": 79.2,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 49.36
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 88,
           "lpg": 47.29
         },
         "aytemiz": {
           "benzin": 79.04,
-          "dizel": 90.98,
+          "dizel": 87.86,
           "lpg": 47.44
         }
       }
@@ -1915,22 +1915,22 @@
       "stations": {
         "opet": {
           "benzin": 80.01,
-          "dizel": 92.03,
-          "lpg": 50.39
+          "dizel": 88.79,
+          "lpg": null
         },
         "shell": {
           "benzin": 80.1,
-          "dizel": 92,
+          "dizel": 88.8,
           "lpg": 49.42
         },
         "po": {
-          "benzin": 80,
-          "dizel": 91.9,
+          "benzin": 80.1,
+          "dizel": 88.9,
           "lpg": 48.01
         },
         "aytemiz": {
           "benzin": 79.89,
-          "dizel": 91.88,
+          "dizel": 88.77,
           "lpg": 48.15
         }
       }
@@ -1940,22 +1940,22 @@
       "stations": {
         "opet": {
           "benzin": 79.18,
-          "dizel": 91.15,
-          "lpg": 49.59
+          "dizel": 87.91,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.3,
-          "dizel": 91.2,
+          "dizel": 88,
           "lpg": 47.59
         },
         "po": {
-          "benzin": 79.2,
-          "dizel": 91.1,
+          "benzin": 79.3,
+          "dizel": 88,
           "lpg": 46.6
         },
         "aytemiz": {
           "benzin": 79.06,
-          "dizel": 91.08,
+          "dizel": 87.89,
           "lpg": 46.68
         }
       }
@@ -1965,22 +1965,22 @@
       "stations": {
         "opet": {
           "benzin": 80,
-          "dizel": 91.99,
-          "lpg": 49.59
+          "dizel": 88.75,
+          "lpg": null
         },
         "shell": {
           "benzin": 80.1,
-          "dizel": 92,
+          "dizel": 88.8,
           "lpg": 51.31
         },
         "po": {
-          "benzin": 80,
-          "dizel": 91.9,
+          "benzin": 80.1,
+          "dizel": 88.9,
           "lpg": 47.61
         },
         "aytemiz": {
           "benzin": 79.88,
-          "dizel": 91.88,
+          "dizel": 88.73,
           "lpg": 47.85
         }
       }
@@ -1990,22 +1990,22 @@
       "stations": {
         "opet": {
           "benzin": 78.14,
-          "dizel": 89.89,
-          "lpg": 48.99
+          "dizel": 86.65,
+          "lpg": null
         },
         "shell": {
           "benzin": 78.2,
-          "dizel": 89.9,
+          "dizel": 86.7,
           "lpg": 46.52
         },
         "po": {
-          "benzin": 78.1,
-          "dizel": 89.8,
+          "benzin": 78.3,
+          "dizel": 86.8,
           "lpg": 45.8
         },
         "aytemiz": {
           "benzin": 78.02,
-          "dizel": 89.78,
+          "dizel": 86.63,
           "lpg": 45.96
         }
       }
@@ -2015,22 +2015,22 @@
       "stations": {
         "opet": {
           "benzin": 79.1,
-          "dizel": 91.05,
-          "lpg": 49.89
+          "dizel": 87.81,
+          "lpg": null
         },
         "shell": {
           "benzin": 79.1,
-          "dizel": 91.1,
+          "dizel": 87.9,
           "lpg": 50.05
         },
         "po": {
-          "benzin": 79.1,
-          "dizel": 91,
+          "benzin": 79.2,
+          "dizel": 87.9,
           "lpg": 46.69
         },
         "aytemiz": {
           "benzin": 78.98,
-          "dizel": 90.88,
+          "dizel": 87.79,
           "lpg": 46.81
         }
       }
@@ -2040,22 +2040,22 @@
       "stations": {
         "opet": {
           "benzin": 78.69,
-          "dizel": 90.44,
+          "dizel": 87.2,
           "lpg": null
         },
         "shell": {
           "benzin": 78.7,
-          "dizel": 90.4,
+          "dizel": 87.2,
           "lpg": 47.88
         },
         "po": {
-          "benzin": 78.6,
-          "dizel": 90.3,
+          "benzin": 78.8,
+          "dizel": 87.3,
           "lpg": 46.59
         },
         "aytemiz": {
           "benzin": 78.57,
-          "dizel": 90.28,
+          "dizel": 87.18,
           "lpg": 46.79
         }
       }
